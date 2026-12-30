@@ -1,0 +1,72 @@
+# Skills
+
+Skills for AI agents, from the tools on [joskoo.men](https://joskoo.men).
+
+## Install
+
+```bash
+npx skills@latest add joskoomen/skills
+```
+
+The installer asks which skills you want and for which agent. To skip the agent question:
+
+```bash
+npx skills@latest add joskoomen/skills -a cursor
+```
+
+To update later:
+
+```bash
+npx skills@latest update
+```
+
+## The skills
+
+### frame
+
+Agree on what one AI agent may do, and who owns it. The skill asks fifteen questions in five letters: Function, Risk, Agreements, Mandate and Evaluation. It may suggest an answer, but you decide. It ends with one page, and one name on it.
+
+Say "fill in FRAME for our support bot" when you start using an agent, or give it more access.
+
+Part of [FRAME](https://joskoo.men/solutions/frame).
+
+### sharpen-decision
+
+Every decision gets one name. This skill questions a team decision until it is sharp: one owner, a mandate that holds in a real case, a why, and a review date. Then it writes the decision into your decision log.
+
+It challenges. You decide. The skill points at what is vague and offers sharper wording; every answer stays yours.
+
+Say "sharpen this decision" after your team agreed on something, or "review our decisions" when it is time to look again.
+
+Part of [Agile Ownership](https://joskoo.men/solutions/agile-ownership).
+
+### review-pr
+
+Reviews a GitHub pull request and posts it as one review, with a thread per finding marked 🔴 P1, 🟠 P2 or 🟢 P3. Also works the other way: as the author it verifies each finding, fixes or rejects it, and answers in every thread.
+
+Needs the `gh` CLI.
+
+### pr
+
+Writes a pull request body that makes the decision visible: what changes, why, the proof, the risk, the decisions with a name on each, and what was not checked.
+
+### The babysitters
+
+Each takes one pull or merge request through repeated AI review rounds: start a review, verify every finding against the code, reply to each one, fix what is worth fixing, push, and go again until the review is clean or a limit is hit. They never merge.
+
+| Skill | Platform | Reviewer | Needs |
+|---|---|---|---|
+| `codex-gh-babysitter` | GitHub | Codex, on `@codex review` | `gh`, the Codex GitHub app |
+| `claude-gh-babysitter` | GitHub | Claude Code Review, on `@claude review` | `gh`, Code Review on the repo (Team or Enterprise) |
+| `codex-glab-babysitter` | GitLab | Codex, on `@codex review` | `glab`, Codex connected to the project (beta) |
+| `claude-glab-babysitter` | GitLab | Claude Code, run on your machine | `glab`, the `claude` CLI |
+
+### test-panel
+
+A panel of personas, 22 to 68 years old, tries out your web app on your own machine, each with their own account and browser. Every problem is repeated by someone else before it counts. Ends with a report and advice about the release.
+
+### break-stuff
+
+Agents who each have their own way of wrecking things try to break your web app on your own machine: double clicks, nonsense input, broken files, two people saving at once. Ends with a list of what really broke.
+
+Both test skills run against local apps only.
