@@ -26,6 +26,8 @@ npx skills@latest update
 
 Agree on what one AI agent may do, and who owns it. The skill asks fifteen questions in five letters: Function, Risk, Agreements, Mandate and Evaluation. It may suggest an answer, but you decide. It ends with one page, and one name on it.
 
+You also get a file for the [FRAME app](https://frame.joskoo.men). Tap "Load a copy" there and pick the file. Saved a copy from the app before? Give it to your agent, and it continues from your answers.
+
 Say "fill in FRAME for our support bot" when you start using an agent, or give it more access.
 
 Part of [FRAME](https://joskoo.men/solutions/frame).
