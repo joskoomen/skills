@@ -28,6 +28,8 @@ Agree on what one AI agent may do, and who owns it. The skill asks fifteen quest
 
 You also get a file for the [FRAME app](https://frame.joskoo.men). Tap "Load a copy" there and pick the file. Saved a copy from the app before? Give it to your agent, and it continues from your answers.
 
+Say "audit this FRAME file" to check one. The skill tells you if the app will load it, and which answers are vague, open or do not fit together. It changes nothing without your yes.
+
 Say "fill in FRAME for our support bot" when you start using an agent, or give it more access.
 
 Part of [FRAME](https://joskoo.men/solutions/frame).
@@ -47,6 +49,12 @@ Part of [Agile Ownership](https://joskoo.men/solutions/agile-ownership).
 Reviews a GitHub pull request and posts it as one review, with a thread per finding marked 🔴 P1, 🟠 P2 or 🟢 P3. Also works the other way: as the author it verifies each finding, fixes or rejects it, and answers in every thread.
 
 Needs the `gh` CLI.
+
+### cve-check
+
+Check the packages of your app for known vulnerabilities (CVEs): the score, the chance of an attack, and the version that fixes it. Your agent then says what it means for your app and what to do first. Changes nothing without your yes. Needs Node.
+
+Say "check this app for CVEs", or "check this every workday" to put it on a schedule that reports only what is new.
 
 ### pr
 
@@ -71,4 +79,4 @@ A panel of personas, 22 to 68 years old, tries out your web app on your own mach
 
 Agents who each have their own way of wrecking things try to break your web app on your own machine: double clicks, nonsense input, broken files, two people saving at once. Ends with a list of what really broke.
 
-Both test skills run against local apps only.
+Both test skills run against local apps only. They first check that the database and services behind the app are local or in test mode too, and stop when they are not.
