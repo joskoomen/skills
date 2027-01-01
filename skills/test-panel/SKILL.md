@@ -11,6 +11,14 @@ For wrecking the app on purpose, use `break-stuff`.
 
 **Local only.** The app runs on this machine: `localhost`, `127.0.0.1`, or a name ending in `.test`, `.localhost` or `.local` that resolves to this machine. Check where a name points before you start. For any other address, say this skill does not run there and stop.
 
+**Local data too.** A local address can still use a live database. Before you show the plan, look up what the running app really uses. Only read, and change no settings:
+
+- **Where to look:** environment variables, `.env` files, the config of the framework and Docker Compose. The running app wins over a file: settings can be cached, or set somewhere else.
+- **Where data is kept:** database, file storage, cache, queue and search. Each must be on this machine: a local file, a local address, or a container that runs here. A local port can be a tunnel to another server, so check which program listens on it.
+- **What goes out by itself:** mail, payments, webhooks and other services. Saving a record can start these without a click. Each must be off, in test mode, or caught on this machine.
+
+Anything that is not local or not in test mode: **stop**. Say what it is and where it points, and what the user can change. Go on when you have looked again and it is right. Cannot find out? Say what you do not know and ask. No answer means no run. Name only the host and the database, never a password or key.
+
 ## 1. Read the request
 
 | Left out | Default |
@@ -49,6 +57,7 @@ Keep to yourself where the problem might be.
 Show one short overview, then ask once:
 
 - the app address and the version or commit that runs there;
+- the database and services it uses, and how you know they are local or in test mode;
 - the personas, the account each uses, and what each will do;
 - where the accounts come from: seed or fixture files in the project, or ones the user gives. One account per persona where possible;
 - that testers create records, all named with a `TEST-` prefix: recommend a backup when the data matters;
