@@ -1,7 +1,7 @@
 ---
 name: claude-glab-babysitter
 description: Babysit a GitLab merge request through repeated Claude review cycles. Runs Claude Code's review on the merge request, posts the findings as a note, triages and verifies every finding, replies, fixes what is worth fixing, pushes, and reviews again until it is clean or a limit is hit. Reads human replies under the review as context. Use only when the owner explicitly requests Claude review, babysitting, or handling Claude's findings on a merge request. Saying a task or MR is ready alone does not start monitoring.
-license: Made by Jos Koomen. Free to use and change. Keep this name when you share it, and do not resell it. Full text at https://github.com/joskoomen/skills/blob/main/LICENSE.md
+license: MIT, made by Jos Koomen. See LICENSE
 ---
 
 # Claude babysitter for GitLab

@@ -1,7 +1,7 @@
 ---
 name: test-panel
 description: A test panel of personas (22 to 68 years old, different characters and jobs, such as an eager starter, a sceptical veteran, a hurried manager, a keyboard-only user) tries out a web app on a local machine, each with their own account and browser, and ends with a report and advice about the release. Use when someone wants a test panel, user test, persona test or acceptance test of a release candidate, branch, PR or feature. Local apps only.
-license: Made by Jos Koomen. Free to use and change. Keep this name when you share it, and do not resell it. Full text at https://github.com/joskoomen/skills/blob/main/LICENSE.md
+license: MIT, made by Jos Koomen. See LICENSE
 ---
 
 # Test panel

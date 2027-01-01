@@ -83,4 +83,4 @@ Both test skills run against local apps only. They first check that the database
 
 ## License
 
-Free to use and change, also in paid work. You can share them with your team or your clients. Keep my name on it when you do: "Made by Jos Koomen, https://github.com/joskoomen/skills". Do not sell them as your own product. Read the [license](LICENSE.md).
+[MIT](LICENSE). Free to use, change and share, also in paid work. When you share a skill, keep the `LICENSE` file with it, so my name stays on it.

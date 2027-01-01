@@ -1,7 +1,7 @@
 ---
 name: codex-glab-babysitter
 description: Babysit a GitLab merge request through repeated Codex review cycles. Triggers "@codex review", waits for Codex, triages and verifies every finding, replies in each thread, fixes what is worth fixing, pushes, and re-triggers until Codex is clean or a limit is hit. Reads human replies inside Codex threads as context. Use only when the owner explicitly requests Codex review, babysitting, or handling Codex findings on a merge request. Saying a task or MR is ready alone does not start monitoring.
-license: Made by Jos Koomen. Free to use and change. Keep this name when you share it, and do not resell it. Full text at https://github.com/joskoomen/skills/blob/main/LICENSE.md
+license: MIT, made by Jos Koomen. See LICENSE
 ---
 
 # Codex babysitter for GitLab

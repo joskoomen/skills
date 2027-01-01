@@ -1,7 +1,7 @@
 ---
 name: sharpen-decision
 description: Sharpen a team decision by challenging it until it has one owner, a real mandate, a why and a review date, then log it. Use when a team decided or is about to decide something, asks who owns a decision, or wants its decisions reviewed.
-license: Made by Jos Koomen. Free to use and change. Keep this name when you share it, and do not resell it. Full text at https://github.com/joskoomen/skills/blob/main/LICENSE.md
+license: MIT, made by Jos Koomen. See LICENSE
 ---
 
 # Sharpen a decision
