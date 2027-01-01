@@ -1,6 +1,7 @@
 ---
 name: review-pr
 description: Review a GitHub pull request and post it as one review with a thread per finding, marked 🔴 P1 / 🟠 P2 / 🟢 P3, with 👀 while busy and 🚀 👍 plus a 👌 comment when clean. Also handles such a review as the author - verify, fix, reply in every thread, resolve. Use when the user says "review PR #123", "review this PR", passes a PR or review link, or asks to check or respond to a review.
+license: Made by Jos Koomen. Free to use and change. Keep this name when you share it, and do not resell it. Full text at https://github.com/joskoomen/skills/blob/main/LICENSE.md
 ---
 
 # Review a pull request

@@ -1,6 +1,7 @@
 ---
 name: frame
 description: Agree on what one AI agent, bot or AI may do, and who owns it. Use when someone starts using an agent, gives it more access, or asks who is responsible for it. Ends with one page, and a file to load in the FRAME app. Also use it to check or audit such a file.
+license: Made by Jos Koomen. Free to use and change. Keep this name when you share it, and do not resell it. Full text at https://github.com/joskoomen/skills/blob/main/LICENSE.md
 ---
 
 # FRAME

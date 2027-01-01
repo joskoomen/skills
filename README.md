@@ -80,3 +80,7 @@ A panel of personas, 22 to 68 years old, tries out your web app on your own mach
 Agents who each have their own way of wrecking things try to break your web app on your own machine: double clicks, nonsense input, broken files, two people saving at once. Ends with a list of what really broke.
 
 Both test skills run against local apps only. They first check that the database and services behind the app are local or in test mode too, and stop when they are not.
+
+## License
+
+Free to use and change, also in paid work. You can share them with your team or your clients. Keep my name on it when you do: "Made by Jos Koomen, https://github.com/joskoomen/skills". Do not sell them as your own product. Read the [license](LICENSE.md).
