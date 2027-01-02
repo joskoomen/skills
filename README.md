@@ -50,7 +50,7 @@ npx skills@latest update
 
 ### frame
 
-Agree on what one AI agent may do, and who owns it. The skill asks fifteen questions in five letters: Function, Risk, Agreements, Mandate and Evaluation. It may suggest an answer, but you decide. It ends with one page, and one name on it.
+Agree on what one AI agent may do, and who owns it. First, a short conversation separates what you have verified from what you assume or still need to find out. Then the skill covers fifteen questions in five letters: Function, Risk, Agreements, Mandate and Evaluation. It may suggest an answer, but you decide. You get a page with one owner and a checklist of outstanding checks, who will do them and when. Keep the checklist with the page.
 
 You also get a file for the [FRAME app](https://frame.joskoo.men). Tap "Load a copy" there and pick the file. Saved a copy from the app before? Give it to your agent, and it continues from your answers.
 
