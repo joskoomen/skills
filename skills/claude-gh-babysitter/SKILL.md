@@ -1,6 +1,7 @@
 ---
 name: claude-gh-babysitter
 description: Babysit a GitHub pull request through repeated Claude Code Review cycles. Triggers "@claude review", waits for the "Claude Code Review" check, triages and verifies every finding, replies in each thread, fixes what is worth fixing, pushes, and re-triggers until the review is clean or a limit is hit. Reads human replies inside review threads as context. Use only when the owner explicitly requests Claude review, babysitting, or handling Claude's findings. Saying a task or PR is ready alone does not start monitoring.
+license: MIT, made by Jos Koomen. See LICENSE
 ---
 
 # Claude babysitter for GitHub

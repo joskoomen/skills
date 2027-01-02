@@ -1,6 +1,7 @@
 ---
 name: codex-gh-babysitter
 description: Babysit a GitHub pull request through repeated Codex review cycles. Triggers "@codex review", waits for the Codex bot, triages and verifies every finding, replies in each thread, fixes what is worth fixing, pushes, and re-triggers until Codex is clean or a limit is hit. Reads human replies inside Codex threads as context. Use only when the owner explicitly requests Codex review, babysitting, or handling Codex findings, or a caller has already obtained that authorization. Saying a task or PR is ready alone does not start monitoring.
+license: MIT, made by Jos Koomen. See LICENSE
 ---
 
 # Codex babysitter for GitHub

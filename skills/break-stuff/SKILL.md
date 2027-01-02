@@ -1,6 +1,7 @@
 ---
 name: break-stuff
 description: Try to break a web app on purpose on a local machine - double clicks, nonsense input, broken files, two people saving at once, pages without the right rights - with several agents who each have their own way of wrecking things, and end with a list of what really broke. Use when someone wants to break things, stress a feature by hand, do chaos or monkey testing, or find edge cases before a release. Local apps only.
+license: MIT, made by Jos Koomen. See LICENSE
 ---
 
 # Break stuff
