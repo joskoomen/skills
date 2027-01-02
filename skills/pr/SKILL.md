@@ -1,6 +1,7 @@
 ---
 name: pr
 description: Use when writing or updating a pull request or merge request body.
+license: MIT, made by Jos Koomen. See LICENSE
 metadata:
   credits: Built on the idea of the pr skill by Matt Pocock (github.com/mattpocock/skills), which credits show-me by Dex Horthy (Humanlayer).
 ---

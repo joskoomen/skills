@@ -1,6 +1,7 @@
 ---
 name: frame
 description: Agree on what one AI agent, bot or AI may do, and who owns it. Use when someone starts using an agent, gives it more access, or asks who is responsible for it. Check assumptions before the interview. Ends with a page, a verification checklist and a file to load in the FRAME app. Also use it to check or audit such a file.
+license: MIT, made by Jos Koomen. See LICENSE
 ---
 
 # FRAME

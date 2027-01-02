@@ -1,14 +1,40 @@
-# Skills
+# AI skills by Jos Koomen
 
-Skills for AI agents, from the tools on [joskoo.men](https://joskoo.men).
+I use these skills to answer practical questions. Who owns a decision? What may an AI agent do on its own? What still needs checking before we ship?
 
-## Install
+**[Browse the skills and examples on joskoo.men](https://joskoo.men/skills)**
+
+## Choose a skill
+
+| I want to… | Skill file | Guide |
+| --- | --- | --- |
+| Set boundaries for an AI agent and name its owner | [frame](skills/frame/SKILL.md) | [Read guide](https://joskoo.men/skills/frame) |
+| Turn a team agreement into a decision with a review date | [sharpen-decision](skills/sharpen-decision/SKILL.md) | [Read guide](https://joskoo.men/skills/sharpen-decision) |
+| Draft a pull or merge request description | [pr](skills/pr/SKILL.md) | [Read guide](https://joskoo.men/skills/pr) |
+| Review a GitHub pull request or respond to feedback with `gh` | [review-pr](skills/review-pr/SKILL.md) | [Read guide](https://joskoo.men/skills/review-pr) |
+| Check dependencies for known vulnerabilities with Node.js | [cve-check](skills/cve-check/SKILL.md) | [Read guide](https://joskoo.men/skills/cve-check) |
+| Watch simulated users try a local web app | [test-panel](skills/test-panel/SKILL.md) | [Read guide](https://joskoo.men/skills/test-panel) |
+| Test how a local app handles bad input and simultaneous edits | [break-stuff](skills/break-stuff/SKILL.md) | [Read guide](https://joskoo.men/skills/break-stuff) |
+
+For repeated review rounds, [choose a babysitter](#the-babysitters) by Git host and reviewer.
+
+## Quick start
+
+You'll need Node.js with `npx` and an agent that supports skills. Run the installer in your project and select `frame` and your agent.
 
 ```bash
 npx skills@latest add joskoomen/skills
 ```
 
-The installer asks which skills you want and for which agent. To skip the agent question:
+Try this in your agent:
+
+> Use FRAME for our support bot. It can draft replies, but a person must approve each one before sending. Ask me one question at a time.
+
+Expect a guided conversation. Once you've answered the questions, you'll have a one-page agreement naming the owner and a file you can load into the [FRAME app](https://frame.joskoo.men).
+
+### Other install options
+
+To preselect Cursor:
 
 ```bash
 npx skills@latest add joskoomen/skills -a cursor
@@ -62,14 +88,16 @@ Writes a pull request body that makes the decision visible: what changes, why, t
 
 ### The babysitters
 
+These skills can post replies and push fixes. Use them on a branch you have permission to change.
+
 Each takes one pull or merge request through repeated AI review rounds: start a review, verify every finding against the code, reply to each one, fix what is worth fixing, push, and go again until the review is clean or a limit is hit. They never merge.
 
 | Skill | Platform | Reviewer | Needs |
 |---|---|---|---|
-| `codex-gh-babysitter` | GitHub | Codex, on `@codex review` | `gh`, the Codex GitHub app |
-| `claude-gh-babysitter` | GitHub | Claude Code Review, on `@claude review` | `gh`, Code Review on the repo (Team or Enterprise) |
-| `codex-glab-babysitter` | GitLab | Codex, on `@codex review` | `glab`, Codex connected to the project (beta) |
-| `claude-glab-babysitter` | GitLab | Claude Code, run on your machine | `glab`, the `claude` CLI |
+| [codex-gh-babysitter](skills/codex-gh-babysitter/SKILL.md) ([guide](https://joskoo.men/skills/babysitters)) | GitHub | Codex, on `@codex review` | `gh`, the Codex GitHub app |
+| [claude-gh-babysitter](skills/claude-gh-babysitter/SKILL.md) ([guide](https://joskoo.men/skills/babysitters)) | GitHub | Claude Code Review, on `@claude review` | `gh`, Code Review on the repo (Team or Enterprise) |
+| [codex-glab-babysitter](skills/codex-glab-babysitter/SKILL.md) ([guide](https://joskoo.men/skills/babysitters)) | GitLab | Codex, on `@codex review` | `glab`, Codex connected to the project (beta) |
+| [claude-glab-babysitter](skills/claude-glab-babysitter/SKILL.md) ([guide](https://joskoo.men/skills/babysitters)) | GitLab | Claude Code, run on your machine | `glab`, the `claude` CLI |
 
 ### test-panel
 
@@ -80,3 +108,7 @@ A panel of personas, 22 to 68 years old, tries out your web app on your own mach
 Agents who each have their own way of wrecking things try to break your web app on your own machine: double clicks, nonsense input, broken files, two people saving at once. Ends with a list of what really broke.
 
 Both test skills run against local apps only. They first check that the database and services behind the app are local or in test mode too, and stop when they are not.
+
+## License
+
+[MIT](LICENSE). Free to use, change and share, also in paid work. When you share a skill, keep the `LICENSE` file with it, so my name stays on it.
